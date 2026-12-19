@@ -1,16 +1,16 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://github.com/adityanaranje/adityanaranje/blob/master/images/gradientline.gif">
+  <img src="https://raw.githubusercontent.com/adityanaranje/adityanaranje/master/images/gradientline.gif">
 </p>
 
 <h1 align="center">Hey 👋, I'm Arman Shikalgar</h1>
 
 <p align="center">
-  🚀 Data Analyst | 🐍 Python Developer | 🎯 Machine Learning Engineer | 💡 Learning Towards AIML
+  🚀 Data Analyst | 🐍 Python Developer | 💡 Building toward AI/ML
 </p>
 
 <p align="center">
-  <img src="http://estruyf-github.azurewebsites.net/api/VisitorHit?user=Arman1263&repo=Arman1263&countColorcountColor&countColor=%237B1E7B"/>
+  <img src="http://estruyf-github.azurewebsites.net/api/VisitorHit?user=Arman1263&repo=Arman1263&countColor=%237B1E7B"/>
   <a href="https://www.linkedin.com/in/arman88/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"></a>
   <a href="https://twitter.com/armanlxl"><img src="https://img.shields.io/badge/Twitter-Follow-red?style=for-the-badge&logo=twitter"></a>
   <a href="https://medium.com/@armanshikalgar"><img src="https://img.shields.io/badge/Medium-black?style=for-the-badge&logo=medium"></a>
@@ -20,14 +20,12 @@
 
 ---
 
-<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-<img src="https://github.com/adityanaranje/adityanaranje/blob/master/spiderman1.gif" width=260 height=180> 
-<img src="https://github.com/adityanaranje/adityanaranje/blob/master/spiderman2.gif" width=300 height=160> 
-<img src="https://github.com/adityanaranje/adityanaranje/blob/master/spiderman1.gif" width=260 height=180> 
-</div>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/adityanaranje/adityanaranje/master/spiderman1.gif" width="260" height="180">
+  <img src="https://raw.githubusercontent.com/adityanaranje/adityanaranje/master/spiderman2.gif" width="300" height="160">
+</p>
 
 ---
-
 
 ## 🛠️ Tech Stack
 
@@ -100,7 +98,6 @@
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white)
 ![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
 
-
 ---
 
 <p align="center">
@@ -114,30 +111,20 @@
 ```
      A productive guy with a creative twist 🎨
 
-     • 🔭 Currently building tools AI powered applications with Python  
-     • 🌱 Learning AI tech stack and automation 
-     • 🤖 Interested in LLM's, Gen AI and Agentic AI  
+     • 🔭 Currently building tools AI powered applications with Python
+     • 🌱 Learning AI tech stack and automation
+     • 🤖 Interested in LLM's, Gen AI and Agentic AI
      • 🏏 Off-screen: Workout, Reading and Journaling
 ```
 
-
 ---
 
-## 🌍 Top Languages
-
-<div style="display: flex; align-items: center;">
-
-  <img src="spiderman5.gif" width="43%" height=350> 
-
-</div>
-
-
---- 
-
 <div align="center">
-  
-![snake gif](https://github.com/Arman1263/Arman1263/blob/output/github-snake-dark.svg)
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arman1263/Arman1263/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arman1263/Arman1263/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Arman1263/Arman1263/output/github-snake.svg" />
+  </picture>
 </div>
 
 ---
@@ -157,7 +144,7 @@ No activity tracked
 ---
 
 <div align="center">
-  
+
 ### ✍️ Today's Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
@@ -166,25 +153,22 @@ No activity tracked
 ---
 
 # 📊 GitHub Stats:
+
 <p align="center">
-  <img src="spiderman4.gif" width="510" height="200" style="border-radius: 15px; margin: 0 20px;">
- </p>
+  <img src="spiderman4.gif" width="510" height="200">
+</p>
 
 <p align="center">
   <img height="165em" src="https://github-readme-stats.shion.dev/api?username=Arman1263&theme=dark&hide_border=true&bg_color=0D1117&title_color=8250DF&icon_color=2EA8E5&text_color=C9D1D9&include_all_commits=false&count_private=false" />
   <img height="165em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Arman1263&theme=dark&hide_border=true&bg_color=0D1117&title_color=8250DF&text_color=C9D1D9&layout=compact" />
 </p>
 
-
-
-<div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
-  <img src="charmander2.gif" width="190" height="200" style="border-radius: 15px;">
-  <img src="thank.gif" width="420" height="200" style="border-radius: 15px; margin: 0 20px;">
-  <img src="pikachu2.gif" width="190" height="200" style="border-radius: 15px;">
-</div>
-
-
+<p align="center">
+  <img src="charmander2.gif" width="190" height="200">
+  <img src="thank.gif" width="420" height="200">
+  <img src="pikachu2.gif" width="190" height="200">
+</p>
 
 <p align="center">
-    <img src="https://github.com/Arman1263/Arman1263/blob/master/spidy.gif" width=280 height=180> 
- </p>
+  <img src="spidy.gif" width="280" height="180">
+</p>
