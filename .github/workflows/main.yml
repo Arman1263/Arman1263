@@ -3,15 +3,17 @@ name: Waka Readme + Snake Animation
 on:
   workflow_dispatch:
   schedule:
-    # WakaTime every 3 hours
-    - cron: "0 */3 * * *"
-    # Snake every 12 hours
-    - cron: "0 */12 * * *"
+    - cron: "0 */3 * * *"   # Waka
+    - cron: "0 */12 * * *"  # Snake
+
+permissions:
+  contents: write
 
 jobs:
   update-readme:
     name: Update Readme with Metrics
     runs-on: ubuntu-latest
+    if: github.event_name != 'schedule' || github.event.schedule == '0 */3 * * *'
     steps:
       - name: WakaTime Readme Stats
         uses: athul/waka-readme@master
@@ -26,16 +28,14 @@ jobs:
     name: Generate Snake Animation
     runs-on: ubuntu-latest
     timeout-minutes: 10
-
+    if: github.event_name != 'schedule' || github.event.schedule == '0 */12 * * *'
     steps:
-      - name: Checkout Repository
-        uses: actions/checkout@v3
+      - uses: actions/checkout@v4
 
       - name: Create dist folder
         run: mkdir -p dist
 
-      # ✅ FIXED: removed ocean.gif (this was causing the progress bar)
-      - name: Generate GitHub Contributions Snake Animations
+      - name: Generate GitHub Contributions Snake
         uses: Platane/snk@v3
         with:
           github_user_name: Arman1263
@@ -46,7 +46,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Deploy to Output Branch
-        uses: peaceiris/actions-gh-pages@v3
+        uses: peaceiris/actions-gh-pages@v4
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
