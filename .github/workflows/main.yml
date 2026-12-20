@@ -1,44 +1,18 @@
-name: Waka Readme + Snake Animation
+name: Snake Animation
 
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */3 * * *"   # Waka
-    - cron: "0 */12 * * *"  # Snake
+    - cron: "0 */12 * * *"
 
 permissions:
   contents: write
 
 jobs:
-  update-readme:
-    name: Update Readme with Metrics
-    runs-on: ubuntu-latest
-    if: github.event_name != 'schedule' || github.event.schedule == '0 */3 * * *'
-    steps:
-      - name: Debug WakaTime key
-        env:
-          KEY: ${{ secrets.WAKATIME_API_KEY }}
-        run: |
-          echo "--- query param, browser UA ---"
-          curl -s -w "\nHTTP %{http_code}\n" -A "Mozilla/5.0" "https://wakatime.com/api/v1/users/current?api_key=$KEY" | head -c 300
-          echo
-          echo "--- Basic auth header ---"
-          curl -s -w "\nHTTP %{http_code}\n" -A "Mozilla/5.0" -H "Authorization: Basic $(echo -n "$KEY" | base64 -w0)" "https://wakatime.com/api/v1/users/current" | head -c 300
-
-      - name: WakaTime Readme Stats
-        uses: athul/waka-readme@master
-        with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-          SHOW_TITLE: true
-          SHOW_TIME: true
-          SHOW_TOTAL: true
-          BLOCKS: ⣀⣄⣤⣦⣶⣷⣿
-
   generate-snake:
     name: Generate Snake Animation
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    if: github.event_name != 'schedule' || github.event.schedule == '0 */12 * * *'
     steps:
       - uses: actions/checkout@v4
 
