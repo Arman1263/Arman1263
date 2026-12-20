@@ -15,6 +15,14 @@ jobs:
     runs-on: ubuntu-latest
     if: github.event_name != 'schedule' || github.event.schedule == '0 */3 * * *'
     steps:
+      - name: Debug WakaTime key
+        env:
+          KEY: ${{ secrets.WAKATIME_API_KEY }}
+        run: |
+          echo "key length: ${#KEY}"
+          [[ "$KEY" == waka_* ]] && echo "starts with waka_: yes" || echo "starts with waka_: NO"
+          curl -s -o /dev/null -w "HTTP %{http_code}\n" "https://wakatime.com/api/v1/users/current?api_key=$KEY"
+
       - name: WakaTime Readme Stats
         uses: athul/waka-readme@master
         with:
